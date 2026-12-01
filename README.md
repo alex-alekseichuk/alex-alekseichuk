@@ -2,7 +2,9 @@
 
 **Senior Software Developer · System Architect · Tech Lead**
 
-20+ years of commercial software development: from low-level C/C++ and assembly to high-load distributed web platforms, ML-powered services, and product-level startup engineering. Backend & full-stack specialist; I build successful solutions both for existing systems/code and for projects from scratch.
+10+ years of commercial software development: from low-level C/C++ and assembly to high-load distributed web platforms,
+ML-powered services, and product-level startup engineering.
+Backend & full-stack specialist; I build successful solutions both for existing systems/code and for projects from scratch.
 
 > 💼 **Open to work** — senior backend / architect / tech lead roles, remote-friendly. Based in Saint Petersburg.
 
@@ -19,20 +21,11 @@
 - **Blockchain** — Ethereum, Solidity (built into a live product at TYMLEZ)
 - **Leadership** — PM / Lead developer / Architect at Plarium; code reviews and tech interviews at TYMLEZ; CTO/co-founder of a startup (Vidix); architect/leader who helped TYMLEZ go public (IPO)
 
-## Career highlights
-
-- **PearlX** · 2022 – 2024 — Architect, Lead Developer, DevOps
-- **Sygnum AG Bank** (Zurich) · 2021 – 2022 — Backend developer: node.js enterprise services, deploy & support in AWS (NestJS, Docker, Terraform)
-- **TYMLEZ** (Netherlands) · 2016 – 2021 — Lead Full-Stack Developer: js/ts full-stack solutions, code review, tech interviews; helped the company grow and go **public (IPO)**
-- **Plarium.com** · 2010 – 2015 — PJM, Lead developer, Architect: design and implementation of high-load solutions for mid-core games in social networks.
-- **Arkadium.com** · 2007 – 2010 — Senior .NET developer: high-load web solutions for casual games (.NET, ASPX, MSSQL).
-- **YesSoftware.com** · 1999 – 2007 — Software Developer: Research and development Windows applications, Client-server solutions and Web Services.
-
 ## Selected achievements
 
 - Designed and built a full-stack FAQ automation system on an NLP/ML model (spaCy + FastAPI) over an existing knowledge base
 - Built profanity filters at both ends of the spectrum: an O(n) vocabulary-tree checker for high-load .NET systems and an NLP/spaCy model for a web portal
-- Solo-designed and delivered a large web system for a **Mattel** project (.NET + LINQ-to-SQL) — a key product during the 2008 crisis
+- Solo-designed and delivered a large web system for a **Mattel** project (.NET + LINQ-to-SQL)
 - Built a PE-module VM + code-obfuscation packer (C/C++, assembler, IDA Pro, SoftICE) that saved the **CodeChargeStudio** brand
 - Engineered a Flash (SWF) byte-code engine for **DemoCharge** — the library was later sold to a third-party company as a product
 - Performed performance tuning of a high-load e-commerce platform (FreeBSD, Apache, PHP, MySQL)
@@ -58,7 +51,7 @@
 
 ## Education
 
-- **Mathematics & Computer Science** — Crimean State University, graduated with honors (red diploma), 1999
+- **Mathematics & Computer Science** — Crimean State University, graduated with honors (red diploma)
 - **Coursera** — Machine Learning, Cryptography, Computer Networks, SaaS with Ruby/RoR (TDD/BDD)
 
 ## Open source & writing
